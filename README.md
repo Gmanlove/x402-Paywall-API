@@ -47,7 +47,7 @@ Request → Check Payment Header
             └─ Has payment? → Verify → Return Data
 ```
 
----
+---install
 
 ## 🚀 Quick Start
 
@@ -110,7 +110,7 @@ curl http://localhost:4000/api/data
     "currency": "STX",
     "displayAmount": "0.1 STX",
     "network": "testnet",
-    "recipientAddress": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM"
+    "recipientAddreST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGMss": "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM"
   },
   "instructions": {
     "step1": "Send the specified amount of STX to the recipient address",
